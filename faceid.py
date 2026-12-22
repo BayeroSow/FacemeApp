@@ -153,10 +153,4 @@ class CamApp(App):
         layout.add_widget(self.button)
         layout.add_widget(self.verification_label)
 
-        # Load tensorflow/keras model
-        self.model = tf.keras.models.load_model('siamesemodelv2.h5', custom_objects={'L1Dist':L1Dist})
-
-
-        # Setup video capture devic
-        self.capture = cv2.VideoCapture(0)
-        Clock.schedule_interval(self.update, 1.0/33.0)
+        
