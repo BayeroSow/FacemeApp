@@ -132,10 +132,7 @@ if __name__ == '__main__':
         detection_threshold = 0.99
         verification_threshold = 0.8
 
-        # Capture input image from our webcam
-        SAVE_PATH = os.path.join('application_data', 'input_image', 'input_image.jpeg')
-      
-
+   
  
 
 
