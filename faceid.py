@@ -134,9 +134,7 @@ if __name__ == '__main__':
 
         # Capture input image from our webcam
         SAVE_PATH = os.path.join('application_data', 'input_image', 'input_image.jpeg')
-        ret, frame = self.capture.read()
-        frame = frame[160:160+250,550:550+250, :]
-        cv2.imwrite(SAVE_PATH, frame)
+      
 
  
 
