@@ -127,10 +127,7 @@ if __name__ == '__main__':
 
 
 
-    def verify(self, *args):
-        # Specify thresholds 
-        detection_threshold = 0.99
-        verification_threshold = 0.8
+   
 
    
  
