@@ -127,7 +127,24 @@ if __name__ == '__main__':
 
 
 
+    def verify(self, *args):
+        # Specify thresholds 
+        detection_threshold = 0.99
+        verification_threshold = 0.8
 
+        # Capture input image from our webcam
+        SAVE_PATH = os.path.join('application_data', 'input_image', 'input_image.jpeg')
+        ret, frame = self.capture.read()
+        frame = frame[160:160+250,550:550+250, :]
+        cv2.imwrite(SAVE_PATH, frame)
+
+
+        # Build results array
+        results = []
+        for image in os.listdir(os.path.join('application_data', 'verification_images')):
+            input_img = self.preprocess(os.path.join('application_data', 'input_image', 'input_image.jpg'))
+            validation_img = self.preprocess(os.path.join('application_data', 'verification_images', image))
+            
 
 
 
