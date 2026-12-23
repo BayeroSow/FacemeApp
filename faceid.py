@@ -138,13 +138,7 @@ if __name__ == '__main__':
         frame = frame[160:160+250,550:550+250, :]
         cv2.imwrite(SAVE_PATH, frame)
 
-
-        # Build results array
-        results = []
-        for image in os.listdir(os.path.join('application_data', 'verification_images')):
-            input_img = self.preprocess(os.path.join('application_data', 'input_image', 'input_image.jpg'))
-            validation_img = self.preprocess(os.path.join('application_data', 'verification_images', image))
-            
+ 
 
 
 
