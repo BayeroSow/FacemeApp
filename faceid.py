@@ -139,10 +139,7 @@ def build(self):
         self.verification_label = Label(text="Verification Uninitiated", size_hint=(1,.1))
 
         # Add itemss to layout
-        layout = BoxLayout(orientation='vertical')
-        layout.add_widget(self.web_cam)
-        layout.add_widget(self.button)
-        layout.add_widget(self.verification_label)
+      
 
 
 
