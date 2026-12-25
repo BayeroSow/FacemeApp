@@ -131,7 +131,25 @@ if __name__ == '__main__':
 
  
       
+def build(self):
+        # Main layout 
+        self.web_cam = Image(size_hint=(1,.8))
+        self.button = Button(text="Verify", on_press=self.verify, size_hint=(1,.1))
+        self.verification_label = Label(text="Verification Uninitiated", size_hint=(1,.1))
 
+        # Add itemss to layout
+        layout = BoxLayout(orientation='vertical')
+        layout.add_widget(self.web_cam)
+        layout.add_widget(self.button)
+        layout.add_widget(self.verification_label)
+
+        # Load tensorflow/keras model
+        self.model = tf.keras.models.load_model('siamesemodelv2.h5', custom_objects={'L1Dist':L1Dist})
+
+
+        # Setup video capture devic
+        self.capture = cv2.VideoCapture(0)
+        Clock.schedule_interval(self.update, 1.0/33.0)
 
 
 
