@@ -126,13 +126,7 @@ if __name__ == '__main__':
 
 
 
-
-    def update(self, *args): 
-
-        # Read frame from opencv
-        ret, frame = self.capture.read()
-        frame = frame[120:120+250,200:2000+250, :]
-        
+ 
  
        
 
