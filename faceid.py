@@ -136,10 +136,7 @@ if __name__ == '__main__':
 
         # Flip horizintal  and convert image to texture
         buf = cv2.flip(frame, 0).tostring()
-        img_texture = Texture.create(size=(frame.shape[1], frame.shape[0]), colorfmt='bgr')
-        img_texture.blit_buffer(buf, colorfmt='bgr', bufferfmt='ubyte')
-        self.web_cam.texture = img_texture
-    
+       
 
  
  
