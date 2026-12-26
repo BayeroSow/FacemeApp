@@ -133,9 +133,7 @@ if __name__ == '__main__':
         ret, frame = self.capture.read()
         frame = frame[120:120+250,200:2000+250, :]
         
-
-        # Flip horizintal  and convert image to texture
-        buf = cv2.flip(frame, 0).tostring()
+ 
        
 
  
