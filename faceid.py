@@ -143,7 +143,7 @@ def build(self):
         # Add itemss to layout
         layout = BoxLayout(orientation='vertical')
         layout.add_widget(self.web_cam)
-        layout.add_widget(self.button)
+        
  
 
         
