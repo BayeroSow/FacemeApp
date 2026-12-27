@@ -133,9 +133,7 @@ if __name__ == '__main__':
  
  
   
-        
-def build(self):
-        # Main layout 
+ 
 
       
 
