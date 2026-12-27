@@ -144,7 +144,7 @@ def build(self):
         layout = BoxLayout(orientation='vertical')
         layout.add_widget(self.web_cam)
         layout.add_widget(self.button)
-        layout.add_widget(self.verification_label)
+ 
 
         
 
