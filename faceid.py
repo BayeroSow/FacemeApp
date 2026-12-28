@@ -134,17 +134,6 @@ if __name__ == '__main__':
 
         # Add itemss to layout
         layout = BoxLayout(orientation='vertical')
-        layout.add_widget(self.web_cam)
-        layout.add_widget(self.button)
-        layout.add_widget(self.verification_label)
-
-        # Load tensorflow/keras model
-        self.model = tf.keras.models.load_model('siamesemodelv2.h5', custom_objects={'L1Dist':L1Dist})
-
- 
-       
-
- 
  
   
  
