@@ -128,8 +128,7 @@ if __name__ == '__main__':
 
      def build(self):
         # Main layout 
-        self.web_cam = Image(size_hint=(1,.8))
-        
+      
  
 
       
